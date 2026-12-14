@@ -208,8 +208,8 @@ importers:
         specifier: 4.4.1
         version: 4.4.1
       '@googleapis/youtube':
-        specifier: 40.1.0
-        version: 40.1.0(supports-color@10.2.2)
+        specifier: 42.0.0
+        version: 42.0.0(supports-color@10.2.2)
       '@honeybadger-io/js':
         specifier: 6.17.2
         version: 6.17.2
@@ -1085,8 +1085,8 @@ packages:
       '@noble/hashes':
         optional: true
 
-  '@googleapis/youtube@40.1.0':
-    resolution: {integrity: sha512-4Us55+JmmRRQ0jHdFVo+E30xWSEpdMyzEJWT2e/R0p3mVKl6H5kVGkB5gDbgVHOEip6ooCCHrbixI5m8JmP7Ow==}
+  '@googleapis/youtube@42.0.0':
+    resolution: {integrity: sha512-8/cBadD5tFia66/C1RTZavWUKuAKhw/8mhEM2/wER9L8+ET5/5uzb8fDBag/WCaqePOxTm9i6TXcMtyn40zV/Q==}
     engines: {node: '>=22.0.0'}
 
   '@honeybadger-io/core@6.12.2':
@@ -3757,6 +3757,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -6581,7 +6582,7 @@ snapshots:
     optionalDependencies:
       '@noble/hashes': 2.4.0
 
-  '@googleapis/youtube@40.1.0(supports-color@10.2.2)':
+  '@googleapis/youtube@42.0.0(supports-color@10.2.2)':
     dependencies:
       googleapis-common: 9.3.1(supports-color@10.2.2)
     transitivePeerDependencies:
