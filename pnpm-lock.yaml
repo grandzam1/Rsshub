@@ -304,8 +304,8 @@ importers:
         specifier: 10.0.1
         version: 10.0.1
       http-cookie-agent:
-        specifier: 8.0.0
-        version: 8.0.0(tough-cookie@6.1.0)(undici@8.12.4)
+        specifier: 9.0.0
+        version: 9.0.0(tough-cookie@6.1.0)(undici@8.12.4)
       https-proxy-agent:
         specifier: 9.1.0
         version: 9.1.0(supports-color@10.2.2)
@@ -3757,6 +3757,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -4246,8 +4247,8 @@ packages:
   http-cache-semantics@4.3.0:
     resolution: {integrity: sha512-M5t5LlJpS1UHMjvwRQVdFHvPISGeLAxNcrWuJkeGh0KxsqCHZ1O3NXZU/8x7cD0BDcGW8kapxMKTvwlqrNkHkA==}
 
-  http-cookie-agent@8.0.0:
-    resolution: {integrity: sha512-c5A2W4NXYRQR+ZOEA+nzLlWj0K7zXAG21UZaDKfZrFSlmmb1MMXBVDhQJNUNYkYJZwFi0ptlNu4r37tEM45tvg==}
+  http-cookie-agent@9.0.0:
+    resolution: {integrity: sha512-uZbXyZA4FEQrn1XMyCzUafQGIrM3S1vKZVL+7pKpsZxEkgexpLVnZPtBVGzMxVVOfikA55QsMaJpS6LO4R3XpA==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       tough-cookie: ^4.0.0 || ^5.0.0 || ^6.0.0
@@ -9252,7 +9253,7 @@ snapshots:
 
   http-cache-semantics@4.3.0: {}
 
-  http-cookie-agent@8.0.0(tough-cookie@6.1.0)(undici@8.12.4):
+  http-cookie-agent@9.0.0(tough-cookie@6.1.0)(undici@8.12.4):
     dependencies:
       agent-base: 9.0.0
       tough-cookie: 6.1.0
