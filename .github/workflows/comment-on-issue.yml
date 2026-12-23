@@ -60,7 +60,7 @@ jobs:
         steps:
             - name: AgentScan
               id: scan
-              uses: MatteoGabriele/agentscan-action@686cb0ad53e79b34a55cfe740b12724356a66c0e # v2.7.0
+              uses: MatteoGabriele/agentscan-action@cf04c35d68aaf0f556a82d91f02d455a6e6d8823 # v2.8.1
               with:
                   github-token: ${{ secrets.GITHUB_TOKEN }}
                   scan-pull-requests: false
