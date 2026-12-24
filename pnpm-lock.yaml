@@ -476,8 +476,8 @@ importers:
         specifier: 10.0.1
         version: 10.0.1(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))
       '@j178/prek':
-        specifier: 0.5.10
-        version: 0.5.10
+        specifier: 0.6.2
+        version: 0.6.2
       '@mswjs/interceptors':
         specifier: 0.45.12
         version: 0.45.12(supports-color@10.2.2)
@@ -1405,66 +1405,73 @@ packages:
   '@isaacs/nonrecursive-glob-match@1.1.0':
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
 
-  '@j178/prek-android-arm64@0.5.10':
-    resolution: {integrity: sha512-UAg5hIe09nm62B1GYf9G/wkRsnuqj72iMmhYh0Ve9bmL8va13onXJD61pPCk0G/TAAKlJmjtYVXwaufD+J0oEA==}
+  '@j178/prek-android-arm64@0.6.2':
+    resolution: {integrity: sha512-LNARUaCllHZlnjZGgmt8ngAeVLxqMLmjadCB2/2GvQKN8mmBfORe/HZRv05IaQ5wxxNUsiGnCHKqwtsO5PDGzg==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [android]
 
-  '@j178/prek-darwin-arm64@0.5.10':
-    resolution: {integrity: sha512-7M98r26eo8iWIozqabc43pqT5Fc1FCLnudCuw/z9smzGXrEnhy+AczaaRGiRO2a4TBTr7Sr7OQUbxcD8foBjaw==}
+  '@j178/prek-darwin-arm64@0.6.2':
+    resolution: {integrity: sha512-/wUxp14eCSLqPwok6PaRnqpR4msqOKUhrrxR1UX499MCu1JcSZkpL6kwYkGaiDisriQBgjXvefojPT4svZt77g==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [darwin]
 
-  '@j178/prek-darwin-x64@0.5.10':
-    resolution: {integrity: sha512-KQxgUJhoN8T6LYrcgaH2rMM34ja525edKskkqTgsNTs4v+ALNh0P2YMBdi1tpM/4FmZkfU62YZsaw64kxQGuXQ==}
+  '@j178/prek-darwin-x64@0.6.2':
+    resolution: {integrity: sha512-kK7K0sTo+n2DyVu1MrgLHWuC+RWT0xyzvXqRV47FnLKpgkPq6VbJSju0Z5kXaYqn/TJ8tawx41GnM8hLSaBsVg==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [darwin]
 
-  '@j178/prek-linux-arm64-gnu@0.5.10':
-    resolution: {integrity: sha512-PlMj/HGN8wA16HSCd1yEjEMd5BwDO0zKVOwZUEEBHxlVhfxYIsGcFVoJgSq+aeJLvrcJk+eBIBxS5TOZrw57nw==}
+  '@j178/prek-linux-arm64-gnu@0.6.2':
+    resolution: {integrity: sha512-lVjI1COrLadzspJm8zBlyBSE/MynY7tb+oM6gueQv/hfQLQDNISCK5uJBGrknWNHvt2G78rSG5xqk05MN4XwRw==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@j178/prek-linux-arm64-musl@0.5.10':
-    resolution: {integrity: sha512-DrDEjjHHtSUKOeSgG8byRg0fZz1+C24on0RHm8i95peE+uyaVhXAVKy3SvVIiYyNkZHLlAlpERUQPDjvMJ2y8w==}
+  '@j178/prek-linux-arm64-musl@0.6.2':
+    resolution: {integrity: sha512-CW0pWcJ0lLKzCl6zpg04b+EmBqUtQW8tTNbhe2jAt/wSaeAq7S+yD3Q5pK/4a9Rflq6gwPNw7DZch251QJ4zoQ==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@j178/prek-linux-x64-gnu@0.5.10':
-    resolution: {integrity: sha512-R8RhrtlqL3h5I31XSEinQpwdEwUTEfQ11fbjio3pHtgB3EuhqFBrsF0O4bHWA6i0qWP85EPFkRv5yB/COCMxLg==}
+  '@j178/prek-linux-riscv64-gnu@0.6.2':
+    resolution: {integrity: sha512-jQh/06FN57sKuchRj2eE8qAEhunsWTQgEeqG57SY++BG3JMx3sMY/uyyO1XTawc/IAwoVU0lXNuIAWj6+BV58g==}
+    engines: {node: '>=18'}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [glibc]
+
+  '@j178/prek-linux-x64-gnu@0.6.2':
+    resolution: {integrity: sha512-ot5Z2Srmro+7K3/lva3RhfHWhEAk0t8bQbBNmv8HS+3AZ3ALPkl9iXOxWd4PEdBks6vxax2DqPJVCjCBLnrbdw==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@j178/prek-linux-x64-musl@0.5.10':
-    resolution: {integrity: sha512-kSA/G5LhZ5JLdwj6mBreoI1JE5AJ/YoeqJlpEF2JU7PKFzLlnJjC+/UMc4/LmMEHq1eZL/ibfqxsK5dEvdihfg==}
+  '@j178/prek-linux-x64-musl@0.6.2':
+    resolution: {integrity: sha512-Sv4f+InIl+2joVJaL0+bgds9AZdKhovQvj5JcoP1Rw4aOPrRPwJmuqff/t3voqW4QoKyNgx/bPJvCxMxhV0tjg==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@j178/prek-win32-arm64-msvc@0.5.10':
-    resolution: {integrity: sha512-oqKfy69S9RBq+kd5s7FkmyLPOXS74wDDtH4yiFaMpIGVeIS1aAQ1IDAeRBGSIsFJrL3v3p+F9m4PXwaA3q39bA==}
+  '@j178/prek-win32-arm64-msvc@0.6.2':
+    resolution: {integrity: sha512-nCTJ2Ott16a8j3VYO+W6Xq5pl06QobJzrVm4aj0xIqAaMCrs9v6YRL73nreBYLveVA4+HMl3Ke+VWS78kj9ulA==}
     engines: {node: '>=18'}
     cpu: [arm64]
     os: [win32]
 
-  '@j178/prek-win32-x64-msvc@0.5.10':
-    resolution: {integrity: sha512-r/1LZGS+33sbb38EANnhCplHf2U28wzuGjWiErgX2M87aZ9mLH8qHXzFa5mmunyaorjUF0iViGoQBvSTSgQlDg==}
+  '@j178/prek-win32-x64-msvc@0.6.2':
+    resolution: {integrity: sha512-QoDWyzWY2EeCV2SXFjL7FuQhnnIP3HGChlFbm5hvMwS8oSNyHfOcqkBtQtmC+OhjUKmXqrr/1HkamZy2U4anCA==}
     engines: {node: '>=18'}
     cpu: [x64]
     os: [win32]
 
-  '@j178/prek@0.5.10':
-    resolution: {integrity: sha512-jAIqPInt43spiPMJja3bZpwBL/5k9jdbZmquFgAIBCBA8AtQzl7bOo6B5VwmAlBXV0W2D2wqHGFFtRve6+Nueg==}
+  '@j178/prek@0.6.2':
+    resolution: {integrity: sha512-vLuOTxq4zTzmbVjr4weg8NO5225dgH/XFxBmPJWHhT1a35Nt4dTwj3UMR+Kgn3YYlIq8KiGrTjkc8WctKyKyGw==}
     engines: {node: '>=18'}
     hasBin: true
 
@@ -3757,6 +3764,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -6820,44 +6828,48 @@ snapshots:
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
-  '@j178/prek-android-arm64@0.5.10':
+  '@j178/prek-android-arm64@0.6.2':
     optional: true
 
-  '@j178/prek-darwin-arm64@0.5.10':
+  '@j178/prek-darwin-arm64@0.6.2':
     optional: true
 
-  '@j178/prek-darwin-x64@0.5.10':
+  '@j178/prek-darwin-x64@0.6.2':
     optional: true
 
-  '@j178/prek-linux-arm64-gnu@0.5.10':
+  '@j178/prek-linux-arm64-gnu@0.6.2':
     optional: true
 
-  '@j178/prek-linux-arm64-musl@0.5.10':
+  '@j178/prek-linux-arm64-musl@0.6.2':
     optional: true
 
-  '@j178/prek-linux-x64-gnu@0.5.10':
+  '@j178/prek-linux-riscv64-gnu@0.6.2':
     optional: true
 
-  '@j178/prek-linux-x64-musl@0.5.10':
+  '@j178/prek-linux-x64-gnu@0.6.2':
     optional: true
 
-  '@j178/prek-win32-arm64-msvc@0.5.10':
+  '@j178/prek-linux-x64-musl@0.6.2':
     optional: true
 
-  '@j178/prek-win32-x64-msvc@0.5.10':
+  '@j178/prek-win32-arm64-msvc@0.6.2':
     optional: true
 
-  '@j178/prek@0.5.10':
+  '@j178/prek-win32-x64-msvc@0.6.2':
+    optional: true
+
+  '@j178/prek@0.6.2':
     optionalDependencies:
-      '@j178/prek-android-arm64': 0.5.10
-      '@j178/prek-darwin-arm64': 0.5.10
-      '@j178/prek-darwin-x64': 0.5.10
-      '@j178/prek-linux-arm64-gnu': 0.5.10
-      '@j178/prek-linux-arm64-musl': 0.5.10
-      '@j178/prek-linux-x64-gnu': 0.5.10
-      '@j178/prek-linux-x64-musl': 0.5.10
-      '@j178/prek-win32-arm64-msvc': 0.5.10
-      '@j178/prek-win32-x64-msvc': 0.5.10
+      '@j178/prek-android-arm64': 0.6.2
+      '@j178/prek-darwin-arm64': 0.6.2
+      '@j178/prek-darwin-x64': 0.6.2
+      '@j178/prek-linux-arm64-gnu': 0.6.2
+      '@j178/prek-linux-arm64-musl': 0.6.2
+      '@j178/prek-linux-riscv64-gnu': 0.6.2
+      '@j178/prek-linux-x64-gnu': 0.6.2
+      '@j178/prek-linux-x64-musl': 0.6.2
+      '@j178/prek-win32-arm64-msvc': 0.6.2
+      '@j178/prek-win32-x64-msvc': 0.6.2
 
   '@jocmp/mercury-parser@3.1.2(supports-color@10.2.2)':
     dependencies:
