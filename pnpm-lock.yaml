@@ -310,8 +310,8 @@ importers:
         specifier: 9.1.0
         version: 9.1.0(supports-color@10.2.2)
       iconv-lite:
-        specifier: 0.7.3
-        version: 0.7.3
+        specifier: 1.1.0
+        version: 1.1.0
       imapflow:
         specifier: 2.11.0
         version: 2.11.0
@@ -3757,6 +3757,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -4287,6 +4288,10 @@ packages:
   iconv-lite@0.7.3:
     resolution: {integrity: sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ==}
     engines: {node: '>=0.10.0'}
+
+  iconv-lite@1.1.0:
+    resolution: {integrity: sha512-HCqqdKMAEvEAuqJlIZumBnJpQrwbcp3i9c0CkyZ7O+o8JZtgcAUKaKQ9/JpCNF/IMrxPPiESDA0WIzRVxfDnqg==}
+    engines: {node: '>=20'}
 
   identifier-regex@1.1.0:
     resolution: {integrity: sha512-SLX4H/vtcYlYnL7XqnuJKHU7Z8517TgsW9nmQiGOgMCjQ8V/deLYu6bEmbGoXe7WMMhc9+EUGyFFneHja8KabA==}
@@ -9304,6 +9309,8 @@ snapshots:
   iconv-lite@0.7.3:
     dependencies:
       safer-buffer: '@nolyfill/safer-buffer@1.0.44'
+
+  iconv-lite@1.1.0: {}
 
   identifier-regex@1.1.0:
     dependencies:
